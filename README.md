@@ -50,6 +50,8 @@ To rebuild the résumé after confirming employment details, install ReportLab i
 your Python environment and run `python assets/cv/build_resume.py`. The generator
 uses the preserved original one-page template and replaces `assets/cv/JMCV.pdf`,
 preserving the portfolio's existing résumé links.
+The website and PDF share `assets/images/jm-profile.jpg`; the PDF generator frames
+its face-and-shoulders crop inside the original template's photo box.
 Inspect both rendered pages and extracted text before publishing. Missing employer
 or date fields stop generation so incomplete employment details cannot overwrite
 the published PDF. The website itself still requires no dependencies or build step.
