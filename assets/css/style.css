@@ -175,6 +175,19 @@ ul {
   padding: 0 20px;
   gap: 24px;
 }
+.header-resume {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 13px;
+  color: var(--accent);
+  white-space: nowrap;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.header-resume.hero-link-visible:not(:focus) {
+  visibility: hidden;
+}
 .nav-toggle {
   background: transparent;
   border: 1px solid var(--line);
@@ -361,10 +374,6 @@ h1 {
   color: var(--muted);
   font-size: 12px;
   line-height: 1.45;
-}
-.portrait-mark {
-  color: var(--text);
-  font-size: 28px;
 }
 .hero-bottom {
   padding-block: 20px;
@@ -636,7 +645,7 @@ a.project-visual:hover .visual-link {
 }
 .expertise-list article {
   display: grid;
-  grid-template-columns: 24px 1fr 15px;
+  grid-template-columns: 24px 1fr;
   gap: 17px;
   padding: 26px 0;
   border-top: 1px solid #b8bdb0;
@@ -712,7 +721,7 @@ a.project-visual:hover .visual-link {
 }
 .workflow-steps li {
   display: grid;
-  grid-template-columns: 22px 1fr 16px;
+  grid-template-columns: 22px 1fr;
   gap: 20px;
   padding: 27px 0;
   border-bottom: 1px solid #494e40;
@@ -728,9 +737,6 @@ a.project-visual:hover .visual-link {
   color: var(--muted);
   font-size: 12px;
   margin-top: 8px;
-}
-.workflow-steps li > span:last-child {
-  color: var(--muted);
 }
 .sheet-footer {
   display: flex;
@@ -1003,9 +1009,6 @@ a.project-visual:hover .visual-link {
     gap: 12px;
     grid-template-columns: 20px 1fr;
   }
-  .expertise-list article > span:last-child {
-    display: none;
-  }
   .workflow-sheet {
     padding: 22px;
   }
@@ -1057,6 +1060,7 @@ a.project-visual:hover .visual-link {
   }
   .site-nav {
     width: 100%;
+    order: 1;
     flex-wrap: wrap;
     gap: 8px 22px;
     margin: 0;
@@ -1203,11 +1207,8 @@ a.project-visual:hover .visual-link {
     font-size: 16px;
   }
   .expertise-list article {
-    grid-template-columns: 24px 1fr 16px;
+    grid-template-columns: 24px 1fr;
     gap: 20px;
-  }
-  .expertise-list article > span:last-child {
-    display: block;
   }
   .workflow-copy > p {
     max-width: 490px;

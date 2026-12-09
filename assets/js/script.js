@@ -56,6 +56,25 @@ if (navToggle && siteNav) {
   mobileViewport.addEventListener('change', syncNavigation);
 }
 
+// Keep the PDF within reach when the hero link is outside the usable viewport.
+const heroResume = document.querySelector('[data-hero-resume]');
+const headerResume = document.querySelector('.header-resume');
+const siteHeader = document.querySelector('.site-header');
+if (heroResume && headerResume && siteHeader && 'IntersectionObserver' in window) {
+  let resumeObserver;
+  const observeHeroResume = () => {
+    resumeObserver?.disconnect();
+    resumeObserver = new IntersectionObserver(
+      ([entry]) => headerResume.classList.toggle('hero-link-visible', entry.intersectionRatio >= 0.75),
+      { rootMargin: `-${siteHeader.offsetHeight}px 0px 0px`, threshold: 0.75 },
+    );
+    resumeObserver.observe(heroResume);
+  };
+  observeHeroResume();
+  if ('ResizeObserver' in window) new ResizeObserver(observeHeroResume).observe(siteHeader);
+  else window.addEventListener('resize', observeHeroResume);
+}
+
 // Content is never hidden while waiting for an animation or observer.
 const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
 if ('IntersectionObserver' in window && !motionPreference.matches) {
