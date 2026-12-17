@@ -21,11 +21,7 @@ local preview. The production site changes only through the existing deployment 
 - `assets/js/script.js` — progressive navigation and optional entrance animations
 - `assets/images/` — existing portrait and project screenshots
 - `assets/cv/JMCV.pdf` — résumé
-- `assets/cv/resume.json` — editable résumé content
-- `assets/cv/build_resume.py` — PDF generator that keeps the original one-page layout (Python + ReportLab; development only)
-- `assets/cv/template-original.pdf` — preserved original visual template used by the generator
 - `workflow-kit/` — proof artifact for AI-assisted engineering workflow design
-- `_bmad-output/implementation-artifacts/spec-portfolio-redesign.md` — approved scope, validation, and review order
 
 ## Design and behavior
 
@@ -46,15 +42,7 @@ font fallbacks. The contact links use the visitor's email client; there is no fo
 
 ## Verification
 
-To rebuild the résumé after confirming employment details, install ReportLab in
-your Python environment and run `python assets/cv/build_resume.py`. The generator
-uses the preserved original one-page template and replaces `assets/cv/JMCV.pdf`,
-preserving the portfolio's existing résumé links.
-The website and PDF share `assets/images/jm-profile.jpg`; the PDF generator frames
-its face-and-shoulders crop inside the original template's photo box.
-Inspect both rendered pages and extracted text before publishing. Missing employer
-or date fields stop generation so incomplete employment details cannot overwrite
-the published PDF. The website itself still requires no dependencies or build step.
+The portfolio links to the published PDF at `assets/cv/JMCV.pdf`. Résumé authoring files are kept privately. Preview and check the PDF before replacing it.
 
 Run `node --check assets/js/script.js` for a syntax check. For browser verification:
 
@@ -67,4 +55,3 @@ Run `node --check assets/js/script.js` for a syntax check. For browser verificat
 
 The redesign was checked with headless Chrome, Playwright interaction assertions,
 and axe accessibility scans. Test tools are isolated from the project's runtime.
-Detailed results and remaining test limits are in the implementation spec.
