@@ -30,6 +30,7 @@
     />
     <link rel="stylesheet" href="./assets/css/style.css" />
     <script src="./assets/js/script.js" defer></script>
+    <script src="./assets/js/analytics.js" defer></script>
   </head>
   <body id="top">
     <a class="skip-link" href="#main">Skip to content</a>
@@ -56,7 +57,7 @@
           <a href="#ai-workflow">Workflow<span class="nav-index" aria-hidden="true">03</span></a>
           <a class="nav-contact" href="#contact">Let’s talk</a>
         </nav>
-        <a class="header-resume" href="./assets/cv/JMCV.pdf" target="_blank" rel="noopener">View résumé</a>
+        <a class="header-resume" data-analytics-action="resume_open" data-placement="header" href="./assets/cv/JMCV.pdf" target="_blank" rel="noopener">View résumé</a>
       </div>
     </header>
 
@@ -84,7 +85,7 @@
             <div class="hero-actions">
               <a class="button button-accent" href="#work"
                 >Explore my work <span aria-hidden="true">↓</span></a
-              ><a class="inline-link" data-hero-resume href="./assets/cv/JMCV.pdf" target="_blank" rel="noopener"
+              ><a class="inline-link" data-hero-resume data-analytics-action="resume_open" data-placement="hero" href="./assets/cv/JMCV.pdf" target="_blank" rel="noopener"
                 >View résumé <span aria-hidden="true">↗</span></a
               >
             </div>
@@ -128,6 +129,7 @@
           <article class="project" data-reveal>
             <a
               class="project-visual visual-pos"
+              data-analytics-action="outbound_click" data-placement="project_card" data-destination="demo" data-project-id="custom_pos"
               href="https://pos-custom.vercel.app/"
               target="_blank"
               rel="noopener"
@@ -158,7 +160,7 @@
               A clearer view of orders and transactions, built around the everyday realities of
               branch operations.
             </p>
-            <details class="project-details">
+            <details class="project-details" data-project-id="custom_pos">
               <summary>Behind the build <span aria-hidden="true">+</span></summary>
               <div class="details-body">
                 <p>
@@ -175,6 +177,7 @@
                 </p>
                 <a
                   class="inline-link"
+                  data-analytics-action="outbound_click" data-placement="project_details" data-destination="demo" data-project-id="custom_pos"
                   href="https://pos-custom.vercel.app/"
                   target="_blank"
                   rel="noopener"
@@ -209,7 +212,7 @@
               Bringing structure to assistance requests, from the first form to review and
               operational visibility.
             </p>
-            <details class="project-details">
+            <details class="project-details" data-project-id="barangay_assistance">
               <summary>Behind the build <span aria-hidden="true">+</span></summary>
               <div class="details-body">
                 <p>
@@ -226,6 +229,7 @@
           <article class="project" data-reveal>
             <a
               class="project-visual visual-api"
+              data-analytics-action="outbound_click" data-placement="project_card" data-destination="github" data-project-id="custom_pos_api"
               href="https://github.com/jmgabriel13/pos-api"
               target="_blank"
               rel="noopener"
@@ -251,7 +255,7 @@
               The foundations behind the interface. Exploring domain modeling and maintainable
               service boundaries.
             </p>
-            <details class="project-details">
+            <details class="project-details" data-project-id="custom_pos_api">
               <summary>Behind the build <span aria-hidden="true">+</span></summary>
               <div class="details-body">
                 <p>
@@ -264,6 +268,7 @@
                 </p>
                 <a
                   class="inline-link"
+                  data-analytics-action="outbound_click" data-placement="project_details" data-destination="github" data-project-id="custom_pos_api"
                   href="https://github.com/jmgabriel13/pos-api"
                   target="_blank"
                   rel="noopener"
@@ -273,24 +278,24 @@
             </details>
           </article>
           <article class="project project-offset" data-reveal>
-            <a class="project-visual visual-api visual-loan" href="https://github.com/jmgabriel13/MoneyMeChallenge" target="_blank" rel="noopener" aria-label="View Loan Quote Calculator source code on GitHub in a new tab">
+            <a class="project-visual visual-api visual-loan" data-analytics-action="outbound_click" data-placement="project_card" data-destination="github" data-project-id="loan_quote_calculator" href="https://github.com/jmgabriel13/MoneyMeChallenge" target="_blank" rel="noopener" aria-label="View Loan Quote Calculator source code on GitHub in a new tab">
               <div class="visual-topline mono"><span>FinTech / Full-stack challenge</span><span>04</span></div>
               <div class="api-wordmark" aria-hidden="true"><span>LOAN<span class="api-slash">/</span></span><span>QUOTE<span class="api-dot">.</span></span></div>
               <div class="api-layers mono"><span>.NET API</span><span>React / TypeScript</span><span>Calculation tests</span></div><span class="visual-link" aria-hidden="true">↗</span>
             </a>
             <div class="project-heading"><h3>Loan Quote Calculator</h3><span class="mono">ASP.NET Core / React / SQL</span></div>
             <p class="project-description">A full-stack lending workflow that turns customer and product data into a clear repayment quote.</p>
-            <details class="project-details"><summary>Behind the build <span aria-hidden="true">+</span></summary><div class="details-body"><p><strong>The problem.</strong> Applicants need a clear view of repayment options.</p><p><strong>The approach.</strong> Separate domain, application, infrastructure, and web layers cover interest, fees, and failure cases.</p><p><strong>Proof.</strong> Focused unit tests cover calculation and handler behavior. Public coding-challenge project.</p><a class="inline-link" href="https://github.com/jmgabriel13/MoneyMeChallenge" target="_blank" rel="noopener">Explore source code <span aria-hidden="true">↗</span></a></div></details>
+            <details class="project-details" data-project-id="loan_quote_calculator"><summary>Behind the build <span aria-hidden="true">+</span></summary><div class="details-body"><p><strong>The problem.</strong> Applicants need a clear view of repayment options.</p><p><strong>The approach.</strong> Separate domain, application, infrastructure, and web layers cover interest, fees, and failure cases.</p><p><strong>Proof.</strong> Focused unit tests cover calculation and handler behavior. Public coding-challenge project.</p><a class="inline-link" data-analytics-action="outbound_click" data-placement="project_details" data-destination="github" data-project-id="loan_quote_calculator" href="https://github.com/jmgabriel13/MoneyMeChallenge" target="_blank" rel="noopener">Explore source code <span aria-hidden="true">↗</span></a></div></details>
           </article>
           <article class="project" data-reveal>
-            <a class="project-visual visual-api visual-poiesis" href="https://github.com/jmgabriel13/poiesis" target="_blank" rel="noopener" aria-label="View Poiesis source code on GitHub in a new tab">
+            <a class="project-visual visual-api visual-poiesis" data-analytics-action="outbound_click" data-placement="project_card" data-destination="github" data-project-id="poiesis" href="https://github.com/jmgabriel13/poiesis" target="_blank" rel="noopener" aria-label="View Poiesis source code on GitHub in a new tab">
               <div class="visual-topline mono"><span>Content platform / React + CMS</span><span>05</span></div>
               <div class="api-wordmark" aria-hidden="true"><span>POIESIS<span class="api-dot">.</span></span></div>
               <div class="api-layers mono"><span>React</span><span>Tailwind</span><span>Strapi</span></div><span class="visual-link" aria-hidden="true">↗</span>
             </a>
             <div class="project-heading"><h3>Poiesis</h3><span class="mono">React / Tailwind / Strapi</span></div>
             <p class="project-description">A content-managed portfolio experience with a React frontend and Strapi administration layer.</p>
-            <details class="project-details"><summary>Behind the build <span aria-hidden="true">+</span></summary><div class="details-body"><p><strong>The problem.</strong> Content should evolve without editing presentation code for every change.</p><p><strong>The approach.</strong> React consumes structured content from Strapi; the admin repository defines editable content types.</p><a class="inline-link" href="https://github.com/jmgabriel13/poiesis" target="_blank" rel="noopener">Explore frontend <span aria-hidden="true">↗</span></a> <a class="inline-link" href="https://github.com/jmgabriel13/poiesis-admin" target="_blank" rel="noopener">Explore CMS <span aria-hidden="true">↗</span></a></div></details>
+            <details class="project-details" data-project-id="poiesis"><summary>Behind the build <span aria-hidden="true">+</span></summary><div class="details-body"><p><strong>The problem.</strong> Content should evolve without editing presentation code for every change.</p><p><strong>The approach.</strong> React consumes structured content from Strapi; the admin repository defines editable content types.</p><a class="inline-link" data-analytics-action="outbound_click" data-placement="project_details" data-destination="github" data-project-id="poiesis" href="https://github.com/jmgabriel13/poiesis" target="_blank" rel="noopener">Explore frontend <span aria-hidden="true">↗</span></a> <a class="inline-link" data-analytics-action="outbound_click" data-placement="project_details" data-destination="github" data-project-id="poiesis" href="https://github.com/jmgabriel13/poiesis-admin" target="_blank" rel="noopener">Explore CMS <span aria-hidden="true">↗</span></a></div></details>
           </article>
           <article class="project project-offset" data-reveal>
             <div class="project-visual visual-tor">
@@ -319,7 +324,7 @@
               Connecting shipping, dispatch, and remittance approvals in a business operations
               system.
             </p>
-            <details class="project-details">
+            <details class="project-details" data-project-id="tor_web_app">
               <summary>Project context <span aria-hidden="true">+</span></summary>
               <div class="details-body">
                 <p>
@@ -337,6 +342,7 @@
         </div>
         <a
           class="work-footer inline-link"
+          data-analytics-action="outbound_click" data-placement="work_footer" data-destination="github"
           href="https://github.com/jmgabriel13"
           target="_blank"
           rel="noopener"
@@ -491,7 +497,7 @@
         <div class="experience-intro" data-reveal>
           <p class="section-label mono"><span>04 /</span> Along the way</p>
           <h2 id="experience-title">Built on<br />experience.</h2>
-          <a class="inline-link" href="./assets/cv/JMCV.pdf" target="_blank" rel="noopener"
+          <a class="inline-link" data-analytics-action="resume_open" data-placement="experience" href="./assets/cv/JMCV.pdf" target="_blank" rel="noopener"
             >View full résumé <span aria-hidden="true">↗</span></a
           >
         </div>
@@ -549,6 +555,7 @@
             <h2 id="contact-title">Let’s build<br />something <em>good.</em></h2>
             <a
               class="contact-arrow"
+              data-analytics-action="contact_intent" data-placement="contact_icon"
               href="mailto:jmgabriel12.jg@gmail.com"
               aria-label="Email JM Gabriel"
               ><span aria-hidden="true">↗</span></a
@@ -559,7 +566,7 @@
               Have a .NET role, an API to build, or a workflow to rethink?<br />I’d love to hear
               about it.
             </p>
-            <a class="contact-email" href="mailto:jmgabriel12.jg@gmail.com"
+            <a class="contact-email" data-analytics-action="contact_intent" data-placement="contact_email" href="mailto:jmgabriel12.jg@gmail.com"
               >jmgabriel12.jg@gmail.com <span aria-hidden="true">↗</span></a
             >
           </div>
@@ -573,11 +580,26 @@
       >
       <p class="mono">Thoughtfully built. Always evolving.</p>
       <nav aria-label="Social links">
-        <a href="https://github.com/jmgabriel13" target="_blank" rel="noopener">GitHub ↗</a
-        ><a href="https://www.linkedin.com/in/johnmarkgabriel/" target="_blank" rel="noopener"
+        <a data-analytics-action="outbound_click" data-placement="footer" data-destination="github" href="https://github.com/jmgabriel13" target="_blank" rel="noopener">GitHub ↗</a
+        ><a data-analytics-action="outbound_click" data-placement="footer" data-destination="linkedin" href="https://www.linkedin.com/in/johnmarkgabriel/" target="_blank" rel="noopener"
           >LinkedIn ↗</a
         ><a href="#top">Back to top ↑</a>
       </nav>
+      <details class="footer-privacy" id="privacy">
+        <summary>Privacy &amp; Analytics</summary>
+        <div class="privacy-copy">
+          <p data-analytics-state>Analytics is off for this page.</p>
+          <p>When enabled, this portfolio uses GoatCounter, an external analytics provider, to improve its content and layout. It counts visits and selected uses of project details, résumé links, external links, and email links. It reports totals, country-level statistics, and screen width.</p>
+          <p>GoatCounter temporarily processes IP addresses and browser User-Agent information to count visits without double-counting reloads. This configuration stores no new browser or operating-system statistics, keeps no individual browsing history, and sets no persistent analytics tracking cookies. Aggregate statistics are configured to expire after 365 days.</p>
+          <p>This portfolio is hosted on GitHub Pages. GoatCounter operates from Ireland and says it stores data in Finland and Germany. See <a href="https://www.goatcounter.com/help/privacy">GoatCounter’s privacy policy</a>.</p>
+          <p>Your opt-out is saved in this browser’s local storage, separate from analytics cookies. It stops future collection in this browser profile and across its tabs. It cannot remove past counts, carry across browsers or devices, or survive clearing site data. For privacy questions or to object, <a href="#contact">contact the site owner</a>.</p>
+          <div data-analytics-preference hidden>
+            <label><input type="checkbox" id="analytics-opt-out" aria-describedby="analytics-preference-status" /> Opt out of analytics on this browser</label>
+            <p id="analytics-preference-status" role="status"></p>
+          </div>
+          <p>Analytics is off when JavaScript is disabled.</p>
+        </div>
+      </details>
     </footer>
   </body>
 </html>

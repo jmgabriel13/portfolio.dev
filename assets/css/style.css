@@ -853,6 +853,7 @@ a.project-visual:hover .visual-link {
 }
 .site-footer {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 24px;
@@ -874,6 +875,42 @@ a.project-visual:hover .visual-link {
 }
 .site-footer nav a:hover {
   color: var(--accent);
+}
+
+
+.footer-privacy {
+  flex-basis: 100%;
+  color: var(--muted);
+  font-size: 12px;
+}
+.footer-privacy summary {
+  width: fit-content;
+  padding-block: 12px;
+  min-height: 44px;
+  cursor: pointer;
+}
+.footer-privacy summary:focus-visible {
+  outline-offset: -2px;
+}
+.footer-privacy summary:hover {
+  color: var(--accent);
+}
+.privacy-copy {
+  max-width: 66ch;
+  line-height: 1.65;
+}
+.privacy-copy p {
+  margin-bottom: 12px;
+}
+.privacy-copy a {
+  text-decoration: underline;
+}
+.privacy-copy label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  cursor: pointer;
 }
 
 /* Visible by default: JavaScript only animates entering sections. */
