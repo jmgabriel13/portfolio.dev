@@ -1,0 +1,33 @@
+# IDE and internal project files
+/.vs/
+/_bmad-output/
+/_tests/
+/_private/
+/reports/
+/evidence/
+/screenshots/
+/captures/
+/recovery/
+/recovery-*/
+/phase*-recovery-*/
+/tmp/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.local.json
+*.local.yaml
+*.local.yml
+*.local.toml
+*.pem
+*.key
+*.pfx
+*.p12
+/credentials.json
+
+# Résumé authoring inputs. Keep JMCV.pdf public.
+/assets/cv/build_resume.py
+/assets/cv/resume.json
+/assets/cv/template-original.pdf
+__pycache__/
